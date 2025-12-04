@@ -31,7 +31,7 @@ let number2 = document.getElementById("num2");
 let spanNum = document.getElementById("numResult");
 
 function displayResult() {
-    let Result = number1.value + " " + number2.value;
+    let Result = Number(number1.value) + Number(number2.value);
     spanNum.innerHTML = Result
 }
 
