@@ -35,3 +35,42 @@ function displayResult() {
     spanNum.innerHTML = Result
 }
 
+let x ="volvo" + 16 + 4;
+console.log(x);
+
+const person = {
+    firstname: "John",
+    lastname: "Doe",
+    age: 40,
+    eyecolor: "blue",
+    residence: "Port Harcourt",
+  };
+  console.log(person);
+
+  const cars = ["Saab", "Volvo", "BMW"];
+  console.log(cars);
+
+  let newR = 7 % 2;
+  console.log(newR);
+
+  console.log(newR++);
+
+  console.log(++newR);
+
+  let gh = "5";
+
+  gh === 5;  // "s" === 5
+
+  console.log(gh === 5);
+
+  gh != 5; // "5" ! = 5
+
+console.log(gh != 5);
+
+let text1 = "BE";
+let text2 = "BA";
+let resultA = text1 < text2; // "A" < "B"
+
+console.log(resultA);
+
+SVGAnimatedLengthList
