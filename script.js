@@ -74,3 +74,52 @@ let resultA = text1 < text2; // "A" < "B"
 console.log(resultA);
 
 SVGAnimatedLengthList
+
+
+let gender = prompt("select your gender")
+
+if (gender == "male"){
+    alert("You are a male human, go to Hall 1");
+}
+else if (gender == "female") {
+    alert("You are a female human, go to Hall 2");
+}
+else {alert("You are not a human, please go home!");
+}
+
+
+// A Scoring Application
+let score = prompt("enter student score between 0 - 100");
+
+// validating the user's input
+if (!isNaN(parseFloat(score)) && isFinite(score)) {
+    console.log(`score: ${score} is number`);
+    
+    if (score >= 90) {
+    alert("Grade: A+");
+}
+else if (score >= 80) {
+    alert("Grade: A");
+}
+else if (score >= 70) {
+    alert("Grade: B");
+}
+else if (score >= 50) {
+    alert("Grade: C");
+}
+else if (score >= 45) {
+    alert("Grade: D");
+}
+else {
+    alert("Grade: F");
+}
+}
+else {
+    const alphabeticalRegex = /^[a-zA-Z]+$/;
+    if (alphabeticalRegex.test(score)) {
+        alert("The score is an alphabetical string, please enter a number");
+    }
+    else {
+        alert("The score is neither a number or an alphabet")
+    }
+}
